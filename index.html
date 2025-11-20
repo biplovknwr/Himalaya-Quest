@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himalaya Quest Tours | Nepal Adventure Travel</title>
+
+    <!-- Bootstrap 5 CSS CDN -->
+    <!-- BS Component: Bootstrap core styling -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- External Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- ========================================= -->
+    <!-- BS Component: Responsive Navbar (Part 2)  -->
+    <!-- ========================================= -->
+    <nav class="navbar navbar-expand-lg navbar-dark main-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                Himalaya Quest
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div id="mainNav" class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#services" class="nav-link">Trips</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#team" class="nav-link">Guides</a></li>
+                    <li class="nav-item"><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- ========================================= -->
+    <!-- BS Component: Hero / Jumbotron (Part 1)   -->
+    <!-- ========================================= -->
+    <section id="home" class="hero-section d-flex align-items-center text-center text-lg-start">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Text Column -->
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h1 class="display-4 fw-bold mb-3">
+                        Discover Nepal with <span class="highlight-text">Himalaya Quest Tours</span>
+                    </h1>
+                    <p class="lead mb-4">
+                        Guided treks, cultural journeys, and once-in-a-lifetime mountain
+                        adventures crafted by local experts.
+                    </p>
+                    <button class="btn btn-primary btn-lg me-2">
+                        Book a Free Consultation
+                    </button>
+                    <button class="btn btn-outline-light btn-lg">
+                        View Popular Routes
+                    </button>
+                </div>
+
+                <!-- Image Column -->
+                <div class="col-lg-6 text-center">
+                    <img src="assets/images/mountain.png"
+                         class="img-fluid rounded shadow-lg"
+                         alt="Trekkers walking towards snow-capped mountains in Nepal">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- BS Component: Three Feature Columns       -->
+    <!-- (3 divs with icon, heading, text, button)-->
+    <!-- ========================================= -->
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Choose Your Adventure</h2>
+                <p class="text-muted">
+                    Whether you are a first-time trekker or an experienced climber, we have a
+                    journey designed for you.
+                </p>
+            </div>
+
+            <div class="row text-center g-4">
+                <!-- Feature 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <img src="assets/images/trecking.jpg" class="mb-3"
+                                 width="72"
+                                 alt="Trekking boot icon">
+                            <h3 class="h5 fw-bold mb-3">Classic Treks</h3>
+                            <p class="mb-3">
+                                Explore iconic trails like Everest Base Camp and Annapurna Circuit
+                                with certified local guides and small groups.
+                            </p>
+                            <a href="#contact" class="btn btn-outline-primary btn-sm">
+                                Get Trek Itinerary
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <img src="assets/images/temple.jpg" class="mb-3"
+                                 width="72"
+                                 alt="Temple icon">
+                            <h3 class="h5 fw-bold mb-3">Cultural Journeys</h3>
+                            <p class="mb-3">
+                                Experience ancient temples, vibrant local markets, and homestays
+                                in Kathmandu Valley and beyond.
+                            </p>
+                            <a href="#contact" class="btn btn-outline-primary btn-sm">
+                                Plan a Culture Trip
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <img src="assets/images/safari.jpg" class="mb-3"
+                                 width="72"
+                                 alt="Binoculars icon">
+                            <h3 class="h5 fw-bold mb-3">Wildlife & Safari</h3>
+                            <p class="mb-3">
+                                Discover rhinos, tigers, and rare birds on expertly guided safaris
+                                in Chitwan and Bardia National Parks.
+                            </p>
+                            <a href="#contact" class="btn btn-outline-primary btn-sm">
+                                Explore Wildlife Tours
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- BS Component: Two .row Grids with Image  -->
+    <!-- and Text (Part 1 requirement)            -->
+    <!-- ========================================= -->
+    <section id="about" class="py-5 about-section">
+        <div class="container">
+
+            <!-- Row 1: Text Left, Image Right -->
+            <div class="row align-items-center mb-5">
+                <div class="col-md-6">
+                    <h2 class="fw-bold mb-3">Locally Owned, Globally Trusted</h2>
+                    <p>
+                        Himalaya Quest Tours is a Kathmandu-based company founded by Nepali
+                        mountain guides. We combine deep local knowledge with international
+                        safety standards.
+                    </p>
+                    <p>
+                        Every itinerary is carefully designed to balance acclimatization,
+                        comfort, and authentic cultural experiences.
+                    </p>
+                </div>
+                <div class="col-md-6 text-center">
+                    <img src="assets/images/trecking.jpg"
+                         class="img-fluid rounded shadow-sm"
+                         alt="Trekkers walking on a mountain trail in Nepal">
+                </div>
+            </div>
+
+            <!-- Row 2: Image Left, Text Right -->
+            <div class="row align-items-center flex-md-row-reverse">
+                <div class="col-md-6">
+                    <h2 class="fw-bold mb-3">Responsible & Sustainable Travel</h2>
+                    <p>
+                        We partner with local lodges, support community projects, and follow
+                        “leave no trace” principles on every trek.
+                    </p>
+                    <p>
+                        A portion of every booking helps fund education programs in rural
+                        mountain villages.
+                    </p>
+                </div>
+                <div class="col-md-6 text-center">
+                    <img src="assets/images/about-lake.png"
+                         class="img-fluid rounded shadow-sm"
+                         alt="Turquoise high-altitude lake surrounded by Himalayan peaks">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- BS Component: Team / Cards (4 People)    -->
+    <!-- ========================================= -->
+    <section id="team" class="py-5 bg-light team-section text-center">
+        <div class="container">
+            <h2 class="fw-bold mb-4">Meet Your Mountain Guides</h2>
+            <p class="text-muted mb-5">
+                Our certified guides have years of experience leading safe, memorable
+                expeditions through the Himalayas.
+            </p>
+
+            <div class="row g-4">
+                <!-- Guide 1 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <img src="assets/images/biplov.jpg"
+                                 class="rounded-circle mb-3"
+                                 width="130" height="130"
+                                 alt="Portrait of guide Biplov Kunwar">
+                            <h5 class="fw-bold mb-1">Biplov Kunwar</h5>
+                            <p class="small text-muted mb-2">Senior Trek Leader</p>
+                            <p class="small">
+                                15+ years guiding Everest and Langtang treks, wilderness
+                                first-aid certified.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Guide 2 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <img src="assets/images/ashish.jpg"
+                                 class="rounded-circle mb-3"
+                                 width="130" height="130"
+                                 alt="Portrait of guide ashish giri">
+                            <h5 class="fw-bold mb-1">Ashish Giri</h5>
+                            <p class="small text-muted mb-2">Culture & City Specialist</p>
+                            <p class="small">
+                                Expert in Kathmandu Valley heritage tours and local homestay
+                                experiences.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Guide 3 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <img src="assets/images/rohit.jpg"
+                                 class="rounded-circle mb-3"
+                                 width="130" height="130"
+                                 alt="Portrait of guide Rohit Kc">
+                            <h5 class="fw-bold mb-1">Rohit Kc</h5>
+                            <p class="small text-muted mb-2">Wildlife Guide</p>
+                            <p class="small">
+                                Licensed naturalist leading safaris in Chitwan and Bardia
+                                National Parks.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Guide 4 -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <img src="assets/images/pratik.jpg"
+                                 class="rounded-circle mb-3"
+                                 width="130" height="130"
+                                 alt="Portrait of guide pratik dhakal">
+                            <h5 class="fw-bold mb-1">Pratik Dhakal</h5>
+                            <p class="small text-muted mb-2">Altitude Specialist</p>
+                            <p class="small">
+                                Focused on high-altitude acclimatization, safety briefings,
+                                and risk management.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- BS Component: Carousel with Indicators   -->
+    <!-- and Controls (Part 3)                   -->
+    <!-- ========================================= -->
+    <section class="py-5 carousel-section">
+        <div class="container">
+            <h2 class="fw-bold mb-4 text-center">A Glimpse of Nepal</h2>
+
+            <div id="nepalCarousel" class="carousel slide" data-bs-ride="carousel">
+
+                <!-- Carousel indicators -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#nepalCarousel" data-bs-slide-to="0"
+                            class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#nepalCarousel" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#nepalCarousel" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                </div>
+
+                <!-- Carousel inner -->
+                <div class="carousel-inner rounded shadow-lg">
+                    <div class="carousel-item active">
+                        <img src="assets/images/sunrise.jpg"
+                             class="d-block w-100"
+                             alt="Sunrise over Himalayan mountain range">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Golden Sunrise in the Himalayas</h5>
+                            <p>Start your trek with panoramic views above the clouds.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="assets/images/temple.png"
+                             class="d-block w-100"
+                             alt="Prayer flags and stupa in Nepal">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Culture at Every Turn</h5>
+                            <p>Explore ancient monasteries, stupas, and mountain villages.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="assets/images/safari.jpg"
+                             class="d-block w-100"
+                             alt="Jeep safari with wildlife in grasslands">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Wildlife Adventures</h5>
+                            <p>Spot rhinos, elephants, and rare birds on guided safaris.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carousel controls -->
+                <button class="carousel-control-prev" type="button"
+                        data-bs-target="#nepalCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+
+                <button class="carousel-control-next" type="button"
+                        data-bs-target="#nepalCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- BS Component: Accordion (Part 4)         -->
+    <!-- 4 heading + contents                     -->
+    <!-- ========================================= -->
+    <section id="faq" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="fw-bold mb-4 text-center">Frequently Asked Questions</h2>
+
+            <div class="accordion" id="faqAccordion">
+
+                <!-- FAQ 1 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="faqHeadingOne">
+                        <button class="accordion-button" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#faqCollapseOne"
+                                aria-expanded="true" aria-controls="faqCollapseOne">
+                            Do I need prior trekking experience?
+                        </button>
+                    </h2>
+                    <div id="faqCollapseOne" class="accordion-collapse collapse show"
+                         aria-labelledby="faqHeadingOne" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Not necessarily. We offer beginner-friendly treks with gradual
+                            altitude gain and daily briefings. Our guides will help you prepare
+                            and set a comfortable pace.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="faqHeadingTwo">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#faqCollapseTwo"
+                                aria-expanded="false" aria-controls="faqCollapseTwo">
+                            What is included in the tour price?
+                        </button>
+                    </h2>
+                    <div id="faqCollapseTwo" class="accordion-collapse collapse"
+                         aria-labelledby="faqHeadingTwo" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Most packages include accommodation during the trek, guided services,
+                            required permits, domestic transfers, and most meals. We will send
+                            a detailed breakdown with your quote.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="faqHeadingThree">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#faqCollapseThree"
+                                aria-expanded="false" aria-controls="faqCollapseThree">
+                            How safe are your trips?
+                        </button>
+                    </h2>
+                    <div id="faqCollapseThree" class="accordion-collapse collapse"
+                         aria-labelledby="faqHeadingThree" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Safety is our highest priority. All guides are trained in
+                            wilderness first aid, we monitor weather and altitude carefully,
+                            and we build extra buffer days into high-altitude itineraries.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="faqHeadingFour">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#faqCollapseFour"
+                                aria-expanded="false" aria-controls="faqCollapseFour">
+                            When is the best time to visit Nepal?
+                        </button>
+                    </h2>
+                    <div id="faqCollapseFour" class="accordion-collapse collapse"
+                         aria-labelledby="faqHeadingFour" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            The main trekking seasons are March–May and September–November,
+                            when the weather is generally stable and views are clear. We can
+                            also suggest off-season options based on your interests.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- BS Component: Contact Section (Part 5)   -->
+    <!-- Form + Text/List                         -->
+    <!-- ========================================= -->
+    <section id="contact" class="py-5 contact-section">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Contact Form -->
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-3">Plan Your Nepal Adventure</h2>
+                    <p class="mb-4">
+                        Tell us a bit about your travel dates, fitness level, and interests.
+                        We will design a custom itinerary within 1–2 business days.
+                    </p>
+
+                    <form>
+                        <div class="mb-3">
+                            <label for="fullName" class="form-label">Full Name</label>
+                            <input type="text" id="fullName" class="form-control"
+                                   placeholder="Your full name">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="emailAddress" class="form-label">Email Address</label>
+                            <input type="email" id="emailAddress" class="form-control"
+                                   placeholder="you@example.com">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="travelMonth" class="form-label">Preferred Travel Month</label>
+                            <input type="text" id="travelMonth" class="form-control"
+                                   placeholder="e.g., October 2026">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Trip Details</label>
+                            <textarea id="message" class="form-control" rows="4"
+                                      placeholder="Tell us about your ideal trip..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            Request Custom Itinerary
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info / List -->
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-3">Contact & Office Details</h2>
+                    <p>
+                        Our travel specialists are based in Kathmandu and available to answer
+                        your questions by email or video call.
+                    </p>
+
+                    <ul class="list-unstyled mb-3">
+                        <li class="mb-2">
+                            <strong>Email:</strong> hello@himalayaquesttours.com
+                        </li>
+                        <li class="mb-2">
+                            <strong>Phone (Nepal):</strong> +977-1-555-1234
+                        </li>
+                        <li class="mb-2">
+                            <strong>Office:</strong> Thamel, Kathmandu, Nepal
+                        </li>
+                    </ul>
+
+                    <p class="mb-2">
+                        Office hours (Nepal Time):
+                    </p>
+                    <ul>
+                        <li>Sunday – Friday: 9:00 AM – 6:00 PM</li>
+                        <li>Saturday: By appointment only</li>
+                    </ul>
+
+                    <p class="small text-muted mt-3">
+                        We can also schedule a call that fits your local time in Canada,
+                        Europe, or Australia.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- BS Component: Simple Footer              -->
+    <!-- ========================================= -->
+    <footer class="py-3 text-center footer-section">
+        <div class="container">
+            <p class="mb-0 small">
+                &copy; <span id="year"></span> Himalaya Quest Tours. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap 5 JS Bundle (with Popper) -->
+    <!-- BS Component: JS bundle to support navbar, carousel, accordion -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- Small script to auto-update year -->
+    <script>
+        const yearSpan = document.getElementById("year");
+        if (yearSpan) {
+            yearSpan.textContent = new Date().getFullYear();
+        }
+    </script>
+</body>
+</html>

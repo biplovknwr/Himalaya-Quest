@@ -1,0 +1,151 @@
+/* =========================================
+   Global Styles & Color Palette
+   ========================================= */
+/*
+Palette:
+- Dark navy: #0b1020
+- Primary blue: #1e6fff
+- Accent orange: #ff8a4a
+- Light background: #f7f7fb
+- Text main: #1d1f25
+- Text muted: #6c717c
+*/
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #ffffff;
+    color: #1d1f25;
+}
+
+/* Hero highlight text */
+.highlight-text {
+    color: #ff8a4a;
+}
+
+/* =========================================
+   Navbar
+   ========================================= */
+.main-navbar {
+    background: linear-gradient(90deg, #0b1020 0%, #1e6fff 60%, #0b1020 100%);
+}
+
+.navbar-brand {
+    letter-spacing: 0.04em;
+}
+
+.nav-link {
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   Hero Section
+   ========================================= */
+.hero-section {
+    min-height: 70vh;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+    background: radial-gradient(circle at top left, rgba(30, 111, 255, 0.12) 0%, transparent 55%),
+                radial-gradient(circle at bottom right, rgba(255, 138, 74, 0.18) 0%, #0b1020 70%);
+    color: #f7f7fb;
+}
+
+/* Primary button override using hex */
+.btn-primary {
+    background-color: #1e6fff;
+    border-color: #1e6fff;
+}
+
+.btn-primary:hover {
+    background-color: #174fcc;
+    border-color: #174fcc;
+}
+
+/* Outline-light button */
+.btn-outline-light {
+    color: #f7f7fb;
+    border-color: #f7f7fb;
+}
+
+.btn-outline-light:hover {
+    background-color: rgba(247, 247, 251, 0.12);
+}
+
+/* =========================================
+   Sections
+   ========================================= */
+.about-section {
+    background-color: #ffffff;
+}
+
+.team-section {
+    background-color: #f7f7fb;
+}
+
+.carousel-section {
+    background-color: #ffffff;
+}
+
+.contact-section {
+    background: linear-gradient(135deg, #0b1020 0%, #1b2640 100%);
+    color: #f7f7fb;
+}
+
+.contact-section .form-control {
+    background-color: rgba(255, 255, 255, 0.09);
+    border-color: rgba(255, 255, 255, 0.25);
+    color: #f7f7fb;
+}
+
+.contact-section .form-control::placeholder {
+    color: rgba(247, 247, 251, 0.6);
+}
+
+/* =========================================
+   Cards & Images
+   ========================================= */
+.card {
+    border-radius: 0.75rem;
+}
+
+img.rounded-circle {
+    border: 3px solid #1e6fff;
+}
+
+.carousel-inner img {
+    max-height: 480px;
+    object-fit: cover;
+}
+
+/* =========================================
+   Accordion
+   ========================================= */
+.accordion-button {
+    background-color: #f7f7fb;
+    color: #1d1f25;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #1e6fff;
+    color: #ffffff;
+}
+
+.accordion-body {
+    background-color: #ffffff;
+}
+
+/* =========================================
+   Footer
+   ========================================= */
+.footer-section {
+    background-color: #0b1020;
+    color: #f7f7fb;
+}
+
+/* Small text tweaks */
+.text-muted {
+    color: #6c717c !important;
+}
